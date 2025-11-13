@@ -1,0 +1,2 @@
+#Tue Nov 04 10:22:52 WITA 2025
+java.home=C\:\\Program Files\\Android\\Android Studio\\jbr
