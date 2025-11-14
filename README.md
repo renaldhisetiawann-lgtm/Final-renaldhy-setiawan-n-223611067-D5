@@ -189,10 +189,10 @@ Nama	Keterangan
 Nama:	Renaldhy Setiawan N
 NIM:	223611067
 Kelas:	D5
-Dosen Pengampu:	Samuel Yakobus Padang 
+Dosen Pengampu:	ir.Semuel Yacobus Padang, S.Kom., M.Kom
 
 📚 Lisensi
 Proyek ini digunakan untuk keperluan pembelajaran Pemrograman Jaringan.
 Tidak untuk tujuan komersial atau distribusi ulang tanpa izin dosen pengampu.
 
-<p align="center"> Dibuat dengan ❤ menggunakan <b>PHP Native</b><br/> © 2025 Praktikum Pemrograman Jaringan </p> 
+<p align="center"> Dibuat dengan segenap ❤ menggunakan <b>PHP Native</b><br/> © 2025 Praktikum Pemrograman Jaringan Kelas D5, Universitas Kristen Indonesia Toraja</p>
